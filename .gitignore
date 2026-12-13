@@ -1,0 +1,20 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+!*.tfvars.example
+.terraform.lock.hcl.bak
+
+# CloudFormation
+cloudformation/packaged.yaml
+
+# Khoá bí mật — KHÔNG BAO GIỜ commit
+*.pem
+id_rsa*
+id_ed25519*
+nt548-lab1
+.env
+
+.DS_Store
